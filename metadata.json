@@ -1,0 +1,5 @@
+{
+  "name": "shakit",
+  "description": "An online 'Dakku' (diary decoration) platform where users can place links, texts, images, and stickers on a digital canvas.",
+  "requestFramePermissions": []
+}

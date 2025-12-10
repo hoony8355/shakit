@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>온라인 다꾸 만들기 | 링크 기반 감성 꾸미기 플랫폼 - shakit</title>
+    <meta name="description" content="온라인 다꾸를 가장 쉽게 만들 수 있는 무료 꾸미기 플랫폼 shakit. 링크·이미지·스티커로 나만의 다꾸 페이지를 꾸미고 SNS에 공유해보세요.">
+    <meta name="keywords" content="온라인 다꾸, 다꾸, 다꾸 만들기, 온라인 다꾸 사이트, 링크 다꾸, 다꾸 템플릿, 다꾸 예시, 온라인 꾸미기, 감성 다꾸">
+    
+    <!-- Tailwind CSS (Using CDN for simplicity in this setup, normally would use PostCSS) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Gowun+Dodum&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+    
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              gaegu: ['Gaegu', 'cursive'],
+              dodum: ['Gowun Dodum', 'sans-serif'],
+              nanum: ['Nanum Pen Script', 'cursive'],
+            },
+            colors: {
+              brand: {
+                50: '#fdf2f8',
+                100: '#fce7f3',
+                500: '#ec4899',
+                600: '#db2777',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        font-family: 'Gowun Dodum', sans-serif;
+        background-color: #f8f9fa;
+      }
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "firebase/": "https://aistudiocdn.com/firebase@^12.6.0/",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "vite": "https://aistudiocdn.com/vite@^7.2.7",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.2",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
